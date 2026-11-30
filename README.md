@@ -37,5 +37,7 @@ A MySQL-based Complaint and Support Ticket Management System designed to manage 
 - SQL Queries
 - Project Presentation
 
-## Author
+## Author ##
+**Deepika Ailuri**
+
 Developed as a MySQL Database Project.
